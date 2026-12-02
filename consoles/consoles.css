@@ -78,3 +78,10 @@
 .note b {
     color: var(--text)
 }
+
+@media(max-height  :980px) {
+
+    .grid4 {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
